@@ -1,0 +1,6 @@
+{
+  "name": "ManualGit — Manual Académico Colaborativo",
+  "description": "Espacio de trabajo colaborativo para estructurar un repositorio GitHub, gestionar issues y tablero Kanban, trabajar con ramas y pull requests, resolver conflictos, etiquetar versiones y exportar el manual final en PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
